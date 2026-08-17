@@ -1,6 +1,7 @@
 ---
 type: reference
 up: "[[Home_EDMD]]"
+timestamp: "2026-08-17T13:45:30Z"
 ---
 
 # Wiki Schema — EDMD
@@ -47,6 +48,7 @@ tags: [topic-a, topic-b]
 - `type:` — what kind of page this is (use `untyped` if unsure)
 - `up:` — parent page in the hierarchy (usually a category page or index)
 - `created:` — `YYYY-MM-DD` the page was first written. Set once, at creation, and never changed afterward.
+- `timestamp:` — ISO 8601 UTC datetime of the last substantive edit. See below.
 
 **Optional typed edges** (add when the relationship is clear):
 - `source:` — literature or raw source this page summarizes
@@ -54,8 +56,8 @@ tags: [topic-a, topic-b]
 - `supports:` / `criticizes:` — claim or page this provides evidence for or against
 - `related:` — lateral connection (prefer specific edges above when possible)
 
-**Optional dated field**:
-- `modified:` — `YYYY-MM-DD` set by hand whenever an ingest materially updates an existing page's content (not on typo fixes or cross-reference housekeeping). Absent on pages that have never been revised post-creation. See Ingest step 3 below for when to set it.
+**Provenance timestamp**:
+- `timestamp:` — ISO 8601 UTC datetime of the last substantive edit. OKF-conformant field (Google Cloud Open Knowledge Format spec, June 2026). Set by hand during ingest: `date -u +%Y-%m-%dT%H:%M:%SZ`. `created:` is kept separately as the page's original creation date and is never updated after creation.
 
 ### `mondo:` — MONDO ontology ids
 
@@ -230,7 +232,7 @@ When new sources, experiments, or milestones arrive:
 
 1. Read the source material
 2. Discuss key takeaways with the user
-3. Create new pages or update existing ones (with frontmatter). New pages get `created:` set to today; existing pages being materially updated get `modified:` set to today (see the Frontmatter section above for what counts as "material").
+3. Create new pages or update existing ones (with frontmatter). New pages get `created:` set to today. For any EXISTING page whose content changes, set `timestamp:` to the current UTC datetime (`date -u +%Y-%m-%dT%H:%M:%SZ`).
 4. Update cross-references on all affected pages
 5. Update `index_EDMD.md`
 6. Append to `log_EDMD.md`

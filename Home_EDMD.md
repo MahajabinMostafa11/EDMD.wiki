@@ -27,24 +27,27 @@ EDMD is genetically heterogeneous — seven distinct MONDO-cataloged subtypes, e
 
 | Subtype | Inheritance | Gene | MONDO |
 |---|---|---|---|
-| EDMD1 | X-linked | EMD | MONDO:0100531 |
-| EDMD2 | Autosomal dominant | LMNA | MONDO:0021569 |
-| EDMD3 | Autosomal recessive | LMNA | MONDO:0014676 |
-| EDMD4 | Autosomal dominant | SYNE1 | MONDO:0013071 |
-| EDMD5 | Autosomal dominant | SYNE2 | MONDO:0013072 |
-| EDMD6 | X-linked | FHL1 | MONDO:0800318 |
-| EDMD7 | Autosomal dominant | TMEM43 | MONDO:0013677 |
+| [EDMD1](EDMD1-EMD) | X-linked | EMD | MONDO:0100531 |
+| [EDMD2](EDMD2-LMNA-Autosomal-Dominant) | Autosomal dominant | LMNA | MONDO:0021569 |
+| [EDMD3](EDMD3-LMNA-Autosomal-Recessive) | Autosomal recessive | LMNA | MONDO:0014676 |
+| [EDMD4](EDMD4-SYNE1) | Autosomal dominant | SYNE1 | MONDO:0013071 |
+| [EDMD5](EDMD5-SYNE2) | Autosomal dominant | SYNE2 | MONDO:0013072 |
+| [EDMD6](EDMD6-FHL1) | X-linked | FHL1 | MONDO:0800318 |
+| [EDMD7](EDMD7-TMEM43) | Autosomal dominant | TMEM43 | MONDO:0013677 |
 
 **Note on EDMD6:** unlike the other six subtypes, MONDO:0800318 currently carries **no OMIM cross-reference** in Monarch's knowledge graph (only GARD/MEDGEN/UMLS xrefs). OMIM has no phenotype entry titled "Emery-Dreifuss muscular dystrophy 6" — the closest OMIM phenotype for FHL1-related disease is OMIM:300696 ("X-linked myopathy with postural muscle atrophy," XMPMA), but that maps to a different MONDO term (MONDO:0010401), not MONDO:0800318. Treat EDMD6 as MONDO-only until OMIM/Monarch reconcile this.
 
 ## Categories
 
-<!-- As top-level categories emerge in index_EDMD.md, mirror their
-     headers here with 1-3 representative links per category. This is a
-     curated human-facing nav surface, not a comprehensive catalog —
-     leave that to the Index. -->
+### Disease Subtypes
 
-*No categories yet. Add them here as the wiki grows.*
+- [EDMD1 (EMD)](EDMD1-EMD)
+- [EDMD3 (LMNA, autosomal recessive)](EDMD3-LMNA-Autosomal-Recessive) — MONDO id correction landed here
+- [EDMD6 (FHL1)](EDMD6-FHL1) — the one subtype with no OMIM xref
+
+### Sources
+
+- [Publications-EDMD-Corpus](Publications-EDMD-Corpus) — 1002-record bibliography backing the subtype pages
 
 ## Getting Started
 

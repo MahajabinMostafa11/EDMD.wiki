@@ -25,6 +25,6 @@ The autosomal recessive form of Emery-Dreifuss muscular dystrophy, caused by var
 
 ## Notes
 
-The MONDO correction on this page (0008406 → 0014676) is the reason this ingest exists: the prior id resolved to a term the live API marks obsolete, with no automatic redirect. Treat any other MONDO id encountered in older notes as unverified until re-checked against `api-v3.monarchinitiative.org`.
+The MONDO correction on this page (0008406 → 0014676) is the reason this ingest exists: the prior id resolved to a term the live API marks obsolete, with no automatic redirect. Treat any other MONDO id encountered in older notes as unverified until re-checked against `api-v3.monarchinitiative.org`. It is the first of two id corrections made during this ingest — the other is the OMIM correction on [EDMD5 (SYNE2)](EDMD5-SYNE2).
 
-See also: [Home](Home_EDMD), [Publications-EDMD-Corpus](Publications-EDMD-Corpus), [EDMD2 (LMNA, autosomal dominant)](EDMD2-LMNA-Autosomal-Dominant)
+See also: [Home](Home_EDMD), [Publications-EDMD-Corpus](Publications-EDMD-Corpus), [EDMD2 (LMNA, autosomal dominant)](EDMD2-LMNA-Autosomal-Dominant), [EDMD5 (SYNE2)](EDMD5-SYNE2)

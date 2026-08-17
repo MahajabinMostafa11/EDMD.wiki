@@ -8,7 +8,7 @@ source: "[[Publications-EDMD-Corpus]]"
 
 # EDMD5 — Autosomal Dominant Emery-Dreifuss Muscular Dystrophy (SYNE2)
 
-An autosomal dominant form of Emery-Dreifuss muscular dystrophy caused by variants in `SYNE2`, which encodes Nesprin-2, a LINC-complex outer-nuclear-membrane protein.
+An autosomal dominant form of Emery-Dreifuss muscular dystrophy caused by variants in `SYNE2`, which encodes Nesprin-2, a [LINC-complex](LINC-Complex) outer-nuclear-membrane protein.
 
 ## Genetics
 
@@ -27,6 +27,6 @@ An autosomal dominant form of Emery-Dreifuss muscular dystrophy caused by varian
 
 ## Notes
 
-The OMIM correction on this page (614707 → 612999) is the second of two id corrections made during this ingest (the other is on [EDMD3](EDMD3-LMNA-Autosomal-Recessive)). Both prior ids were sourced from a lookup that did not verify against the live Monarch API before recording; this page and EDMD3 exist partly to document the correction, not just the subtype.
+The OMIM correction on this page (614707 → 612999) is the second of two id corrections made during this ingest (the other is on [EDMD3](EDMD3-LMNA-Autosomal-Recessive)). Both prior ids were sourced from a lookup that did not verify against the live Monarch API before recording; this page and EDMD3 exist partly to document the correction, not just the subtype. SYNE2/Nesprin-2 is also paralogous to SYNE1/Nesprin-1 ([EDMD4](EDMD4-SYNE1)) and shares [LINC-complex](LINC-Complex) biology with emerin loss in [EDMD1 (EMD)](EDMD1-EMD).
 
-See also: [Home](Home_EDMD), [Publications-EDMD-Corpus](Publications-EDMD-Corpus), [EDMD4 (SYNE1)](EDMD4-SYNE1)
+See also: [Home](Home_EDMD), [Publications-EDMD-Corpus](Publications-EDMD-Corpus), [EDMD4 (SYNE1)](EDMD4-SYNE1), [EDMD1 (EMD)](EDMD1-EMD), [LINC Complex](LINC-Complex)

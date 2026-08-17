@@ -27,6 +27,6 @@ The autosomal dominant, laminopathy form of Emery-Dreifuss muscular dystrophy, c
 
 ## Notes
 
-`LMNA` is the most heavily represented gene in the corpus by a wide margin (421 matches vs. 349 for `EMD`, the next largest — see [EDMD1 (EMD)](EDMD1-EMD)), consistent with lamin A/C's broader disease relevance beyond EDMD (dilated cardiomyopathy, other laminopathies appear in several matched titles above). This page and [EDMD3](EDMD3-LMNA-Autosomal-Recessive) should be read together; the corpus does not currently support cleanly attributing individual papers to one inheritance pattern over the other.
+`LMNA` is the most heavily represented gene in the corpus by a wide margin (421 matches vs. 349 for `EMD`, the next largest — see [EDMD1 (EMD)](EDMD1-EMD)), consistent with lamin A/C's broader disease relevance beyond EDMD (dilated cardiomyopathy, other laminopathies appear in several matched titles above). This page and [EDMD3](EDMD3-LMNA-Autosomal-Recessive) should be read together; the corpus does not currently support cleanly attributing individual papers to one inheritance pattern over the other. Lamin A/C is not itself a [LINC-complex](LINC-Complex) protein, but it anchors emerin at the inner nuclear membrane, putting LMNA-linked EDMD directly adjacent to that machinery.
 
 See also: [Home](Home_EDMD), [Publications-EDMD-Corpus](Publications-EDMD-Corpus), [EDMD3 (LMNA, autosomal recessive)](EDMD3-LMNA-Autosomal-Recessive)

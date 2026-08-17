@@ -42,4 +42,6 @@ Row counts are not mutually exclusive (a paper can mention more than one gene) a
 - [EDMD6 (FHL1)](EDMD6-FHL1)
 - [EDMD7 (TMEM43)](EDMD7-TMEM43)
 
+The [LINC Complex](LINC-Complex) concept page consolidates a mechanism that recurs across the EDMD1, EDMD4, and EDMD5 pages above: several corpus titles matching those three genes co-mention each other's proteins directly (e.g. lamin A anchoring emerin; Nesprin-1/Nesprin-2 sharing a dynein-adapter pathway).
+
 See also: [Home](Home_EDMD)

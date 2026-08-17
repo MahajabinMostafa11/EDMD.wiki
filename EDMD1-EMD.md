@@ -27,6 +27,6 @@ The original, X-linked form of Emery-Dreifuss muscular dystrophy, caused by loss
 
 ## Notes
 
-Emerin binds A-type lamins (see [EDMD2 (LMNA, autosomal dominant)](EDMD2-LMNA-Autosomal-Dominant)) at the inner nuclear membrane, and corpus titles reflect this mechanistic overlap — several EMD-matching papers are jointly LMNA papers (e.g. the lamin-anchors-emerin title above appears in both subtypes' representative lists). EMD and LMNA loss both disrupt the LINC-complex nuclear envelope machinery that the other genetically distinct EDMD subtypes ([EDMD4 (SYNE1)](EDMD4-SYNE1), [EDMD5 (SYNE2)](EDMD5-SYNE2)) also converge on.
+Emerin binds A-type lamins (see [EDMD2 (LMNA, autosomal dominant)](EDMD2-LMNA-Autosomal-Dominant)) at the inner nuclear membrane, and corpus titles reflect this mechanistic overlap — several EMD-matching papers are jointly LMNA papers (e.g. the lamin-anchors-emerin title above appears in both subtypes' representative lists). EMD and LMNA loss both disrupt the [LINC complex](LINC-Complex) nuclear envelope machinery that the other genetically distinct EDMD subtypes ([EDMD4 (SYNE1)](EDMD4-SYNE1), [EDMD5 (SYNE2)](EDMD5-SYNE2)) also converge on.
 
-See also: [Home](Home_EDMD), [Publications-EDMD-Corpus](Publications-EDMD-Corpus)
+See also: [Home](Home_EDMD), [Publications-EDMD-Corpus](Publications-EDMD-Corpus), [LINC Complex](LINC-Complex)

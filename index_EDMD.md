@@ -11,6 +11,7 @@ Catalog of all wiki pages, organized by category.
 ## Overview
 - [Home](Home_EDMD) — Project summary and navigation
 - [SCHEMA](SCHEMA_EDMD) — Wiki conventions and maintenance workflows
+- [Edge-Types](Edge-Types) — Canonical typed-edge predicate vocabulary
 - [Log](log_EDMD) — Chronological record of wiki updates
 
 ## Disease Subtypes
@@ -24,6 +25,7 @@ Seven genetically distinct MONDO-cataloged EDMD subtypes, each with its own sing
 - [EDMD5 (SYNE2)](EDMD5-SYNE2) — MONDO:0013072, corrected from the erroneous OMIM:614707/EDMD lookup
 - [EDMD6 (FHL1)](EDMD6-FHL1) — X-linked, MONDO:0800318, no OMIM xref in Monarch yet
 - [EDMD7 (TMEM43)](EDMD7-TMEM43) — Autosomal dominant, MONDO:0013677
+- [LINC Complex](LINC-Complex) — Shared nuclear-envelope mechanism behind EDMD1, EDMD4, and EDMD5
 
 ## Sources
 

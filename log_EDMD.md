@@ -17,3 +17,10 @@ Chronological record of wiki activity.
 - Verified all seven EDMD subtype OMIM→MONDO mappings against the live Monarch API (api-v3.monarchinitiative.org); corrected EDMD3 (MONDO:0008406, deprecated → MONDO:0014676) and EDMD5 (OMIM:614707, which resolves to an unrelated disease → corrected to OMIM:612999 → MONDO:0013072)
 - Added mondo: as a YAML list to Home_EDMD.md frontmatter (one entry per subtype) plus created: date; documented the list-on-Home vs single-id-on-subtype-page convention, the modified: field, and created: as a required field in SCHEMA_EDMD.md
 - Added scripts/kg/local-context.jsonld (main repo) so build-graph.py resolves MONDO/mondo/modified curies to real IRIs; threaded a --mondo flag through wiki/init-wiki.sh and scripts/adopt.sh for future wikis
+
+## [2026-08-17] ingest | EDMD disease subtype pages from publications corpus
+- by: Mahajabin Mostafa via claude-code
+- Read raw sources/publications_edmd.json (1002 records, PubMed/Web of Science/Google Scholar, 1974-2026); filed Publications-EDMD-Corpus.md (source-summary) documenting its shape and a reproducible keyword-match method for per-subtype coverage
+- Created seven subtype entity pages (EDMD1-EMD through EDMD7-TMEM43), each with a single mondo: id, OMIM status, corpus match count + representative titles, and cross-references
+- Flagged EDMD6 (MONDO:0800318) as having no OMIM xref in Monarch's KG, and flagged SUN1/SUN2/TTN (mentioned in one EDMD7-matching paper as additional EDMD-associated genes) as a lint follow-up — no MONDO subtype page exists for them yet
+- Updated index_EDMD.md (Disease Subtypes + Sources categories) and Home_EDMD.md (Categories section, subtype table now links to pages)

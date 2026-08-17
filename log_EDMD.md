@@ -24,3 +24,10 @@ Chronological record of wiki activity.
 - Created seven subtype entity pages (EDMD1-EMD through EDMD7-TMEM43), each with a single mondo: id, OMIM status, corpus match count + representative titles, and cross-references
 - Flagged EDMD6 (MONDO:0800318) as having no OMIM xref in Monarch's KG, and flagged SUN1/SUN2/TTN (mentioned in one EDMD7-matching paper as additional EDMD-associated genes) as a lint follow-up — no MONDO subtype page exists for them yet
 - Updated index_EDMD.md (Disease Subtypes + Sources categories) and Home_EDMD.md (Categories section, subtype table now links to pages)
+
+## [2026-08-17] lint | Reciprocity, index gap, LINC complex
+- by: Mahajabin Mostafa via claude-code
+- Ran the full lint checklist (orphans, dead links, stale claims, frontmatter, untyped pages, missing concepts, reciprocity via scripts/wiki-reciprocity.py, index gaps, naming, special-file integrity) against wiki/EDMD.wiki/; no orphans, no real dead links, no stale claims, no missing/untyped frontmatter, naming and special files all clean
+- Fixed 3 reciprocity violations from the prior ingest: EDMD1-EMD<->EDMD4-SYNE1, EDMD1-EMD<->EDMD5-SYNE2, EDMD3-LMNA-Autosomal-Recessive<->EDMD5-SYNE2 were one-way
+- Added Edge-Types.md to index_EDMD.md (page existed, was never indexed)
+- Promoted LINC complex to its own concept page (LINC-Complex.md) since EDMD1-EMD, EDMD4-SYNE1, and EDMD5-SYNE2 each independently described the same shared mechanism; linked in from all three plus EDMD2-LMNA-Autosomal-Dominant and Publications-EDMD-Corpus, re-ran reciprocity check clean (0 violations)

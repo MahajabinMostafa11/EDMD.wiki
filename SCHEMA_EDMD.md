@@ -46,12 +46,36 @@ tags: [topic-a, topic-b]
 **Required fields**:
 - `type:` — what kind of page this is (use `untyped` if unsure)
 - `up:` — parent page in the hierarchy (usually a category page or index)
+- `created:` — `YYYY-MM-DD` the page was first written. Set once, at creation, and never changed afterward.
 
 **Optional typed edges** (add when the relationship is clear):
 - `source:` — literature or raw source this page summarizes
 - `extends:` — concept or page this builds upon
 - `supports:` / `criticizes:` — claim or page this provides evidence for or against
 - `related:` — lateral connection (prefer specific edges above when possible)
+
+**Optional dated field**:
+- `modified:` — `YYYY-MM-DD` set by hand whenever an ingest materially updates an existing page's content (not on typo fixes or cross-reference housekeeping). Absent on pages that have never been revised post-creation. See Ingest step 3 below for when to set it.
+
+### `mondo:` — MONDO ontology ids
+
+This wiki tracks EDMD, a genetically heterogeneous condition with seven distinct MONDO-cataloged subtypes (one gene, one inheritance pattern, one MONDO id each — see [Home](Home_EDMD) for the confirmed table). The `mondo:` field takes two different shapes depending on what the page represents:
+
+- **On `Home_EDMD.md` (the umbrella/condition-level page): a LIST.** One entry per genetically distinct subtype, e.g.:
+  ```yaml
+  mondo:
+    - "MONDO:0100531"   # EDMD1, X-linked (EMD)
+    - "MONDO:0021569"   # EDMD2, autosomal dominant (LMNA)
+  ```
+  A list is correct here because Home represents the whole condition, not any single subtype — collapsing to one id would misrepresent the heterogeneity that is the entire reason EDMD is numbered EDMD1–EDMD7 in the first place.
+
+- **On an individual subtype-specific page (once ingest creates one): a SINGLE id.** Once a page exists for one subtype (e.g. `EDMD1-EMD.md`), it gets exactly one `mondo:` value — the id for that subtype only:
+  ```yaml
+  mondo: "MONDO:0100531"
+  ```
+  A subtype page is scoped to one gene, one inheritance pattern, one disease entity; a list there would be a lie about what the page covers.
+
+**Rule of thumb**: `mondo:` is a list only on pages that are genuinely umbrella/multi-subtype pages. Everywhere else — including every page created during the first ingest (step 7) — it is a single quoted string.
 
 **Rules**:
 - Every page gets frontmatter — no exceptions
@@ -206,7 +230,7 @@ When new sources, experiments, or milestones arrive:
 
 1. Read the source material
 2. Discuss key takeaways with the user
-3. Create new pages or update existing ones (with frontmatter)
+3. Create new pages or update existing ones (with frontmatter). New pages get `created:` set to today; existing pages being materially updated get `modified:` set to today (see the Frontmatter section above for what counts as "material").
 4. Update cross-references on all affected pages
 5. Update `index_EDMD.md`
 6. Append to `log_EDMD.md`

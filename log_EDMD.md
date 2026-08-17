@@ -1,7 +1,7 @@
 ---
 type: index
 up: "[[Home_EDMD]]"
-timestamp: "2026-08-17T02:55:16-04:00"
+timestamp: "2026-08-17T13:46:36Z"
 ---
 
 # Log — EDMD
@@ -32,3 +32,10 @@ Chronological record of wiki activity.
 - Fixed 3 reciprocity violations from the prior ingest: EDMD1-EMD<->EDMD4-SYNE1, EDMD1-EMD<->EDMD5-SYNE2, EDMD3-LMNA-Autosomal-Recessive<->EDMD5-SYNE2 were one-way
 - Added Edge-Types.md to index_EDMD.md (page existed, was never indexed)
 - Promoted LINC complex to its own concept page (LINC-Complex.md) since EDMD1-EMD, EDMD4-SYNE1, and EDMD5-SYNE2 each independently described the same shared mechanism; linked in from all three plus EDMD2-LMNA-Autosomal-Dominant and Publications-EDMD-Corpus, re-ran reciprocity check clean (0 violations)
+
+## [2026-08-17] update | Migrate modified: to timestamp: (OKF)
+- by: Mahajabin Mostafa via claude-code
+- Replaced modified: with timestamp: (ISO 8601 UTC datetime, dcterms:date/xsd:dateTime) in scripts/kg/local-context.jsonld, matching Google Cloud's Open Knowledge Format spec (June 2026); created: is unaffected
+- Backfilled timestamp: on all 14 existing pages using each file's real last-commit datetime (git log -1 --format=%aI), not today's date; index_EDMD.md's stray modified: "2026-08-17" (the field had in fact been used once, on this one page, contrary to the initial assumption that it hadn't) was replaced rather than left dangling
+- Updated SCHEMA_EDMD.md: timestamp: added to Required Fields, the modified: documentation replaced with a Provenance timestamp section, and Ingest checklist step 3 now sets timestamp: instead of modified:
+- Threaded timestamp: into wiki/init-wiki.sh's create-mode heredocs (Home/index/log/SCHEMA) alongside created:, using `date -u +%Y-%m-%dT%H:%M:%SZ`

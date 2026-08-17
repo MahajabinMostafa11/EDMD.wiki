@@ -1,6 +1,7 @@
 ---
 type: index
 up: "[[SCHEMA_EDMD]]"
+timestamp: "2026-08-17T02:33:30-04:00"
 tags: [conventions, vocabulary, kg]
 ---
 

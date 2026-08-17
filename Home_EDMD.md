@@ -2,6 +2,7 @@
 type: index
 up: "[[WIKI-INDEX]]"
 created: "2026-08-17"
+timestamp: "2026-08-17T02:48:48-04:00"
 mondo:
   - "MONDO:0100531"   # EDMD1, X-linked (EMD)
   - "MONDO:0021569"   # EDMD2, autosomal dominant (LMNA)

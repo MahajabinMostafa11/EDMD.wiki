@@ -1,7 +1,7 @@
 ---
 type: index
 up: "[[Home_EDMD]]"
-modified: "2026-08-17"
+timestamp: "2026-08-17T02:55:06-04:00"
 ---
 
 # Index — EDMD
